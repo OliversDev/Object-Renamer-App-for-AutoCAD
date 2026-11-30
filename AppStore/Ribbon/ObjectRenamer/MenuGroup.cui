@@ -10,8 +10,8 @@
         <HelpString>Open Object Renamer to preview and safely rename named drawing objects.</HelpString>
         <SmallImage Name="ObjectRenamer16.png" />
         <LargeImage Name="ObjectRenamer32.png" />
-        <ToolTip EnableHelp="true"
-                 HelpSource="ObjectRenamer.html#object-renamer" />
+        <ToolTip CommandName="OW:ObjectRenamer" EnableHelp="true"
+                 HelpSource="ObjectRenamer.html" />
       </Macro>
     </MenuMacro>
   </MacroGroup>

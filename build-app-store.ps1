@@ -48,7 +48,7 @@ Assert-AutoCADApi -Version "2027" -Directory $AutoCAD2027Dir
 
 $storeListing = Join-Path $repositoryRoot "AppStore\STORE-LISTING.md"
 if (-not (Test-Path -LiteralPath $storeListing -PathType Leaf) -or
-    (Get-Content -LiteralPath $storeListing -Raw -Encoding UTF8) -notmatch [regex]::Escape("https://github.com/OliversDev/Object-Renamer-for-AutoCAD/issues")) {
+    (Get-Content -LiteralPath $storeListing -Raw -Encoding UTF8) -notmatch [regex]::Escape("https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/issues")) {
     throw "STORE-LISTING.md must contain the explicit Object Renamer support page."
 }
 
@@ -77,7 +77,7 @@ if ([string]::IsNullOrWhiteSpace([string]$companyDetails.Name) -or
     throw "CompanyDetails must contain Name, URL, and Email."
 }
 
-$supportUrl = "https://github.com/OliversDev/Object-Renamer-for-AutoCAD/issues"
+$supportUrl = "https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/issues"
 $contactDocuments = @(
     (Join-Path $repositoryRoot "README.md"),
     (Join-Path $repositoryRoot "PRIVACY.md"),
@@ -231,10 +231,10 @@ if ($tabDefinition.UID -ne "ID_ADDINSTAB" -or
 $macroNode = $macroDefinition.MenuGroup.MacroGroup.MenuMacro.Macro
 $tooltipDefinition = $macroNode.ToolTip
 if ($null -ne $macroNode.SelectSingleNode("CLICommand") -or
-    $tooltipDefinition.HasAttribute("CommandName") -or
+    $tooltipDefinition.CommandName -ne "OW:ObjectRenamer" -or
     $tooltipDefinition.EnableHelp -ne "true" -or
-    $tooltipDefinition.HelpSource -ne "ObjectRenamer.html#object-renamer") {
-    throw "Object Renamer ribbon must omit CLICommand and tooltip CommandName while retaining contextual F1 help."
+    $tooltipDefinition.HelpSource -ne "ObjectRenamer.html") {
+    throw "Object Renamer ribbon must link the OW:ObjectRenamer tooltip to the bundled ObjectRenamer.html help page."
 }
 
 [xml]$manifestDefinition = Get-Content -LiteralPath (Join-Path $bundle "PackageContents.xml") -Raw

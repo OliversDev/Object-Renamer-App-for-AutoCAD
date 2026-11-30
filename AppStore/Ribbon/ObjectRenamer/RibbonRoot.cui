@@ -8,7 +8,7 @@
         <ModifiedRev MajorVersion="25" MinorVersion="1" UserVersion="0" />
         <RibbonCommandButton UID="RBN_BTN_RENAMER_OPEN"
                              Id="AcRibbonCommandButton"
-                             Text="Object Renamer"
+                             Text="Object&#10;Renamer"
                              ButtonStyle="LargeWithText"
                              MenuMacroID="MM_RENAMER_OPEN"
                              KeyTip="">

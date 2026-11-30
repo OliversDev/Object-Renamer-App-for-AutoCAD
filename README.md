@@ -1,4 +1,4 @@
-# Object Renamer
+# Object Renamer App for AutoCAD
 
 Object Renamer is an AutoCAD add-in for batch-renaming named drawing objects through a common, reviewable workflow.
 
@@ -60,7 +60,7 @@ Run `Apply-Build-Install-Object-Renamer-2026-2027.bat` from the repository root 
 
 Object Renamer does not collect or transmit drawing information, object names, personal information, telemetry, or analytics. See [PRIVACY.md](PRIVACY.md).
 
-Report issues at [Object Renamer support](https://github.com/OliversDev/Object-Renamer-for-AutoCAD/issues) or email [owackenreuther@gmail.com](mailto:owackenreuther@gmail.com). Do not attach confidential drawings or object names.
+Report issues at [Object Renamer support](https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/issues) or email [owackenreuther@gmail.com](mailto:owackenreuther@gmail.com). Do not attach confidential drawings or object names.
 
 ## License
 

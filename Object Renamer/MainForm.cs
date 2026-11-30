@@ -39,7 +39,6 @@ namespace AutoCADRenamer
         public RenamerForm()
         {
             InitializeComponent();
-            ApplyApplicationIcon();
             InitializeObjectTable();
             RenamerTheme.Apply(this, btnRename, footerPanel, Logo, GitHub, LinkedIn);
             RenamerTheme.StyleScrollBarCorner(dataGridScrollCorner);
@@ -66,6 +65,7 @@ namespace AutoCADRenamer
 
         protected override void OnShown(EventArgs e)
         {
+            ApplyApplicationIcon();
             base.OnShown(e);
             QueueScrollBarCornerUpdate();
         }
@@ -76,7 +76,12 @@ namespace AutoCADRenamer
                 .GetManifestResourceStream("AutoCADRenamer.ObjectRenamerIcon.ico"))
             {
                 if (stream == null) return;
-                using (Icon source = new Icon(stream)) Icon = (Icon)source.Clone();
+                using (Icon source = new Icon(stream))
+                {
+                    var dialogIcon = (Icon)source.Clone();
+                    Icon = dialogIcon;
+                    Disposed += (sender, args) => dialogIcon.Dispose();
+                }
             }
         }
 
@@ -900,15 +905,15 @@ namespace AutoCADRenamer
         private void linkLblFootnote_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e) { OpenUrl("https://ca.linkedin.com/in/oliverwackenreuther"); }
         private void linkLblLicense_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            OpenBundledDocument("license.html", "https://github.com/OliversDev/Object-Renamer-for-AutoCAD/blob/master/LICENSE.html");
+            OpenBundledDocument("license.html", "https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/blob/master/LICENSE.html");
         }
         private void linkLblPrivacy_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            OpenBundledDocument("privacy.html", "https://github.com/OliversDev/Object-Renamer-for-AutoCAD/blob/master/PRIVACY.md");
+            OpenBundledDocument("privacy.html", "https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/blob/master/PRIVACY.md");
         }
         private void linkLblHelp_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            OpenBundledDocument("ObjectRenamer.html", "https://github.com/OliversDev/Object-Renamer-for-AutoCAD#readme");
+            OpenBundledDocument("ObjectRenamer.html", "https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD#readme");
         }
 
         private enum ObjectKind

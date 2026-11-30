@@ -26,7 +26,7 @@ Close AutoCAD. Open **Windows Settings > Apps > Installed apps**, select **Objec
 
 ## Support
 
-https://github.com/OliversDev/Object-Renamer-for-AutoCAD/issues
+https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/issues
 
 Email: owackenreuther@gmail.com
 
@@ -44,7 +44,7 @@ Object Renamer supports 64-bit AutoCAD 2026 and AutoCAD 2027. AutoCAD may reject
 
 Object Renamer processes drawing data locally and does not collect, transmit, sell, rent, or share personal information, drawing information, object names, usage information, telemetry, or analytics.
 
-https://github.com/OliversDev/Object-Renamer-for-AutoCAD/blob/master/PRIVACY.md
+https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/blob/master/PRIVACY.md
 
 ## Artwork
 

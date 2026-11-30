@@ -15,5 +15,5 @@ Object Renamer does not share application or drawing data with third parties bec
 
 If a user voluntarily contacts the publisher, information supplied by the user is used only to respond to or diagnose the request, retained only as reasonably necessary, and not sold, rented, shared for advertising, or used for profiling. Users should remove confidential information before supplying support materials. A user may request deletion of personal information voluntarily supplied for support by emailing **owackenreuther@gmail.com**.
 
-This policy will be updated before any future version begins collecting or transmitting application data. Privacy questions and deletion requests may be sent to **owackenreuther@gmail.com**. Technical issues may also be submitted through the [Object Renamer support page](https://github.com/OliversDev/Object-Renamer-for-AutoCAD/issues).
+This policy will be updated before any future version begins collecting or transmitting application data. Privacy questions and deletion requests may be sent to **owackenreuther@gmail.com**. Technical issues may also be submitted through the [Object Renamer support page](https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD/issues).
 

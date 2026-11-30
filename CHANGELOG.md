@@ -10,7 +10,7 @@
 - Excluded protected, anonymous, layout, externally dependent, and reserved records.
 - Added AutoCAD 2026/.NET 8 and AutoCAD 2027/.NET 10 targets.
 - Added built-in Add-ins ribbon integration and contextual F1 help.
-- Renamed the application to Object Renamer; the local repository folder is Object Renamer for AutoCAD and the GitHub slug is Object-Renamer-for-AutoCAD.
+- Renamed the application to Object Renamer; the local repository folder is Object Renamer App for AutoCAD and the GitHub slug is Object-Renamer-App-for-AutoCAD.
 - Replaced the lettered application icon with a text-free, enlarged bidirectional-arrow icon for the window, ribbon, bundle, and Marketplace assets while retaining the clickable OW author logo in the footer.
 - Corrected the contextual F1 command, tooltip help source, packaged help file, and HTML anchor so they resolve to one matching help target.
 - Added a new generic Object Renamer icon family, Marketplace package, documentation, privacy policy, and license.
