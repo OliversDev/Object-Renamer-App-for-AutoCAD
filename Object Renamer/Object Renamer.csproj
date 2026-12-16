@@ -70,4 +70,8 @@
     </EmbeddedResource>
     <EmbeddedResource Include="ObjectRenamerIcon.ico" LogicalName="AutoCADRenamer.ObjectRenamerIcon.ico" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include="../AppStore/ObjectRenamer.bundle/Contents/Help/*.html;../THIRD-PARTY-NOTICES.txt"
+             Link="Help/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

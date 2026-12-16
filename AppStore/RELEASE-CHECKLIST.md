@@ -11,6 +11,7 @@
 ## Functional testing
 
 - Confirm the Object Renamer panel appears only on AutoCAD's standard Add-ins tab.
+- Disconnect from the network. In each supported release, open Object Renamer and click Help. Confirm the browser shows the bundled instructions at a file:/// URL. Repeat with F1 while the filter or script editor has focus. Check the local privacy, license, and notices links.
 - Hover over the ribbon button and press F1; confirm Object Renamer help opens.
 - Test the ribbon button and `OW:ObjectRenamer` in AutoCAD 2026 and 2027.
 - Test all tabs: Layers, Blocks, Dimension Styles, Linetypes, Table Styles, and Text Styles.

@@ -11,8 +11,7 @@
                     ProductCode="{41B804AF-A59E-465B-9F42-C4528DE01251}"
                     UpgradeCode="{54AB8241-B48B-471C-9B1E-491AC508CB42}"
                     Icon="./Contents/Resources/ObjectRenamer.ico"
-                    Helpfile="./Contents/Help/ObjectRenamer.html"
-                    OnlineDocumentation="https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD">
+                    Helpfile="./Contents/Help/ObjectRenamer.html">
   <CompanyDetails Name="Oliver Wackenreuther"
                   URL="https://github.com/OliversDev"
                   Email="owackenreuther@gmail.com" />

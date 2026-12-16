@@ -11,7 +11,7 @@
         <SmallImage Name="ObjectRenamer16.png" />
         <LargeImage Name="ObjectRenamer32.png" />
         <ToolTip CommandName="OW:ObjectRenamer" EnableHelp="true"
-                 HelpSource="ObjectRenamer.html" />
+                 HelpSource="https://apps.autodesk.com/ACAD_E/en/Detail/HelpDoc?appId=6079760307503516229&amp;appLang=en&amp;os=Win64&amp;mode=preview" />
       </Macro>
     </MenuMacro>
   </MacroGroup>

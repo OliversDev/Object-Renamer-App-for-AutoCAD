@@ -233,8 +233,8 @@ $tooltipDefinition = $macroNode.ToolTip
 if ($null -ne $macroNode.SelectSingleNode("CLICommand") -or
     $tooltipDefinition.CommandName -ne "OW:ObjectRenamer" -or
     $tooltipDefinition.EnableHelp -ne "true" -or
-    $tooltipDefinition.HelpSource -ne "ObjectRenamer.html") {
-    throw "Object Renamer ribbon must link the OW:ObjectRenamer tooltip to the bundled ObjectRenamer.html help page."
+    $tooltipDefinition.HelpSource -ne "https://apps.autodesk.com/ACAD_E/en/Detail/HelpDoc?appId=6079760307503516229&appLang=en&os=Win64&mode=preview") {
+    throw "Object Renamer ribbon must link the OW:ObjectRenamer tooltip to the configured Autodesk preview URL."
 }
 
 [xml]$manifestDefinition = Get-Content -LiteralPath (Join-Path $bundle "PackageContents.xml") -Raw

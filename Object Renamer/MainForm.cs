@@ -913,7 +913,52 @@ namespace AutoCADRenamer
         }
         private void linkLblHelp_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            OpenBundledDocument("ObjectRenamer.html", "https://github.com/OliversDev/Object-Renamer-App-for-AutoCAD#readme");
+            OpenLocalHelp();
+        }
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if (keyData != Keys.F1)
+                return base.ProcessCmdKey(ref msg, keyData);
+
+            OpenLocalHelp();
+            return true;
+        }
+
+        private void OpenLocalHelp()
+        {
+            try
+            {
+                string directory = Path.GetDirectoryName(typeof(RenamerForm).Assembly.Location);
+                if (string.IsNullOrEmpty(directory))
+                    throw new InvalidOperationException("Cannot locate the Object Renamer installation.");
+
+                // Installed DLLs live in Contents/<year>. NETLOAD builds keep Help beside the DLL.
+                string bundled = Path.GetFullPath(Path.Combine(directory, "..", "Help"));
+                string local = Path.Combine(directory, "Help");
+                string[] candidates =
+                {
+                    Path.Combine(bundled, "ObjectRenamer.html"),
+                    Path.Combine(local, "ObjectRenamer.html"),
+                    Path.Combine(directory, "ObjectRenamer.html"),
+                    Path.Combine(bundled, "index.html"),
+                    Path.Combine(local, "index.html")
+                };
+                string page = candidates.FirstOrDefault(File.Exists);
+                if (page == null)
+                {
+                    ShowMessageDialog("The local help page is missing. Reinstall Object Renamer to restore it.\r\n\r\nExpected file: " +
+                        candidates[0], "Object Renamer Help", MessageBoxIcon.Warning);
+                    return;
+                }
+
+                OpenUrl(new Uri(page, UriKind.Absolute).AbsoluteUri);
+            }
+            catch (Exception ex)
+            {
+                ShowMessageDialog("Unable to open local help.\r\n\r\n" + ex.Message,
+                    "Object Renamer Help", MessageBoxIcon.Error);
+            }
         }
 
         private enum ObjectKind
